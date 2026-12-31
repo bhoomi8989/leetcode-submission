@@ -67,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/bhoomi8989/leetcode-submission/tree/master/0189-rotate-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/bhoomi8989/leetcode-submission/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
