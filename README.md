@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bhoomi8989/leetcode-submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/bhoomi8989/leetcode-submission/tree/master/1512-number-of-good-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/bhoomi8989/leetcode-submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bhoomi8989/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1678-goal-parser-interpretation](https://github.com/bhoomi8989/leetcode-submission/tree/master/1678-goal-parser-interpretation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/bhoomi8989/leetcode-submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bhoomi8989/leetcode-submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Dynamic Programming
 |  |
